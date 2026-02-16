@@ -1,0 +1,27 @@
+
+ADVANCED ENTERPRISE WEB APPLICATION
+
+Technologies:
+- Spring Boot 3
+- REST APIs
+- JPA (Hibernate)
+- MySQL
+- JWT Authentication
+- Spring Security
+- Swagger
+- Angular Structure
+
+Modules:
+- Authentication (JWT-based)
+- Role-based Authorization
+- User Management
+- Secure REST APIs
+
+Architecture:
+Controller -> Service -> Repository -> Database
+
+Security:
+JWT Token Structure Included
+Spring Security Configuration Included
+
+Academic Advanced Submission Version
